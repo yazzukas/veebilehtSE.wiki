@@ -1,7 +1,10 @@
 # Kirjeldus
 
-Veebilehe eesmärk on tutvustada rubiku kuubiku mängu, kus see alguse sai ja kuidas seda mängida. 
-MUUTA SEDA
+Veebilehe eesmärk on:
+* tutvustada rubiku kuubiku mängu
+* kust rubiku kuubik alguse sai
+* erinevad rekordid 
+* kuidas/kus seda netis mängida saab
 
 # Tiimiliikmed
 
@@ -11,6 +14,7 @@ MUUTA SEDA
 
 # Tööjaotus
 
-* tegi seda
-* tegi toda
+* Avaleht ja mängimise lehekülg - Sten Ambus
+* Ajalugu lehekülg - Ahti Ankro
+* Rekordid lehekülg - Martten Tiitsma
 
