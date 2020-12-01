@@ -16,5 +16,5 @@ Veebilehe eesmärk on:
 
 * Avaleht ja mängimise lehekülg - Sten Ambus
 * Ajalugu lehekülg - Ahti Ankro
-* Rekordid lehekülg - Martten Tiitsma
+* Rekordid lehekülg, JavaScript - Martten Tiitsma
 
